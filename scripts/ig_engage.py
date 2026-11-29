@@ -3,16 +3,17 @@
 
 For every published post in schedule/*.json (last 7 days) that has "cta": {"kw","dm","reply"}, read its comments and send
 each commenter who wrote the keyword ONE private reply (Instagram allows one per comment, within 7 days), plus a short public reply.
-Mode lives in engage/config.json: {"mode": "dry"|"on"|"off"}; default dry (logs what it would send, sends nothing).
+Mode lives in engage/config.json: {"mode": "dry"|"on"|"off", "runner": "github"|"mac"}; default dry (logs what it would send, sends nothing). Only the runner named in config acts (GitHub cron is throttled; the Mac loop, scheduler/engage_local.py, polls every 60s).
 State: engage/state.json {seen, done_users, sent_today, day}; log: engage/log.json (last 200 events).
 Only the standard library. The token comes from the IG_TOKEN secret and is never printed.
 """
 import datetime as dt, glob, json, os, re, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
 
-IG = "https://graph.instagram.com"
+IG = os.environ.get("IG_BASE", "https://graph.instagram.com")   # IG_BASE only for tests
 MAX_PER_DAY = 60
 WEEK = 7 * 86400
 TOKEN = os.environ.get("IG_TOKEN", "")
+RUNNER = os.environ.get("RUNNER", "github")   # the Mac loop (engage_local.py) sets RUNNER=mac
 
 
 def _err(e):
@@ -41,6 +42,8 @@ def ig_post(path, body):
 
 def kw_match(text, kw):
     kw = (kw or "").strip(" 「」\"“”")
+    if kw and re.search(r"[\u3400-\u9fff]", kw):   # Chinese keyword: no word boundaries, 「我要提示詞」 must match
+        return kw.lower() in (text or "").lower()
     plural = "s?" if re.fullmatch(r"[A-Za-z]+", kw or "") else ""   # people write PROMPTS as often as PROMPT
     return bool(kw) and re.search(rf"(?<![\w]){re.escape(kw)}{plural}(?![\w])", text or "", re.I) is not None
 
@@ -75,6 +78,9 @@ def main():
     if mode == "off":
         print("engage off")
         return
+    if cfg.get("runner", "github") != RUNNER:   # only one runner may send; config.json "runner": "github" (default) or "mac"
+        print(f"runner is {cfg.get('runner', 'github')}, not {RUNNER}: nothing to do")
+        return
     st = load("engage/state.json", {})
     seen, done = st.setdefault("seen", {}), st.setdefault("done_users", {})
     today = time.strftime("%Y-%m-%d", time.gmtime())
@@ -82,6 +88,17 @@ def main():
         st["day"], st["sent_today"] = today, 0
     log = load("engage/log.json", [])
     now = time.time()
+    def eligible(job):
+        cta = job.get("cta")
+        if job.get("status") != "published" or not (cta and cta.get("kw") and cta.get("dm")):
+            return False
+        try:
+            return now - dt.datetime.fromisoformat(job["finished"]).timestamp() <= WEEK
+        except Exception:
+            return True
+    if not any(eligible(load(p_, {})) for p_ in glob.glob("schedule/*.json")):
+        print("no published post with a keyword in the last 7 days")   # saves API calls on the 60s Mac loop
+        return
     me = ig_get("me", {"fields": "user_id,username"})
     my_id, my_name = str(me.get("user_id")), me.get("username", "")
     media = {m["permalink"].rstrip("/"): m["id"] for m in ig_get("me/media", {"fields": "id,permalink", "limit": 30}).get("data", [])}
