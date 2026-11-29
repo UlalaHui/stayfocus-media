@@ -50,7 +50,7 @@
    "type": "IMAGE"
   }
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-11-29T15:52:22.908360+00:00",
  "by": "cloud",
  "cta": {
@@ -60,5 +60,7 @@
   "aliases": [
    "prompt"
   ]
- }
+ },
+ "link": "https://www.instagram.com/p/DgVNG_hExoQ/",
+ "finished": "2026-11-29T15:54:40.156030+00:00"
 }
