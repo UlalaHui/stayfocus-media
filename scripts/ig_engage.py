@@ -40,12 +40,48 @@ def ig_post(path, body):
         raise RuntimeError(f"Instagram {path}: {_err(e)}")
 
 
-def kw_match(text, kw):
+_PY = None   # character -> toneless pinyin, from pinyin_map.json next to this script (built by build_pinyin_map.py)
+
+
+def _py():
+    global _PY
+    if _PY is None:
+        _PY = {}
+        try:
+            for syl, chars in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "pinyin_map.json"))).items():
+                for c in chars:
+                    _PY[c] = syl
+        except Exception:
+            pass
+    return _PY
+
+
+_NOISE = re.compile(r"[\s\u3000，。！？、；：,.!?~…·\-_*]+")
+
+
+def _cjk(s):
+    return bool(re.search(r"[\u3400-\u9fff]", s or ""))
+
+
+def _one(text, kw):
     kw = (kw or "").strip(" 「」\"“”")
-    if kw and re.search(r"[\u3400-\u9fff]", kw):   # Chinese keyword: no word boundaries, 「我要提示詞」 must match
-        return kw.lower() in (text or "").lower()
-    plural = "s?" if re.fullmatch(r"[A-Za-z]+", kw or "") else ""   # people write PROMPTS as often as PROMPT
-    return bool(kw) and re.search(rf"(?<![\w]){re.escape(kw)}{plural}(?![\w])", text or "", re.I) is not None
+    if not kw:
+        return False
+    if _cjk(kw):   # Chinese keyword: no word boundaries; also Simplified/Traditional and same-pronunciation (tones ignored) variants
+        t = _NOISE.sub("", text or "").lower()
+        if kw.lower() in t:
+            return True
+        py = _py()
+        k = [py.get(c, c.lower()) for c in kw]
+        tt = [py.get(c, c.lower()) for c in t]
+        return any(tt[i:i + len(k)] == k for i in range(len(tt) - len(k) + 1))
+    plural = "s?" if re.fullmatch(r"[A-Za-z]+", kw) else ""   # people write PROMPTS as often as PROMPT
+    return re.search(rf"(?<![\w]){re.escape(kw)}{plural}(?![\w])", text or "", re.I) is not None
+
+
+def kw_match(text, kw, aliases=()):
+    """True when the comment holds the keyword or one of its aliases (e.g. an English twin like "prompt")."""
+    return any(_one(text, k) for k in [kw, *aliases])
 
 
 def load(path, default):
@@ -124,7 +160,7 @@ def main():
                 continue
             seen[c["id"]] = now
             user = c.get("username", "")
-            if user == my_name or str((c.get("from") or {}).get("id", "")) == my_id or not kw_match(c.get("text"), cta["kw"]):
+            if user == my_name or str((c.get("from") or {}).get("id", "")) == my_id or not kw_match(c.get("text"), cta["kw"], cta.get("aliases") or ()):
                 continue
             key = f"{media_id}:{user}"
             if key in done:
