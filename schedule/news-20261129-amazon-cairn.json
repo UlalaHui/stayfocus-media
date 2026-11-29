@@ -1,0 +1,39 @@
+{
+ "date": "news-20261129-amazon-cairn",
+ "version": "zh-dark",
+ "at": "2026-11-29T10:42:58+08:00",
+ "caption": "🚨 突發｜亞馬遜：駭客的 AI 代理人，自己找到零時差漏洞並拿到伺服器 root！！🤖🔥\n\n1️⃣ 一句指令：據亞馬遜威脅情報，攻擊者只給了目標「取得 shell 存取權」，AI 代理人就自己發現未公開漏洞，拿到一台大學伺服器的 root 權限（Ars Technica 11/24）\n\n2️⃣ 有多快：從摸清應用程式 API 到能在伺服器任意寫檔，約 11 分鐘；漏洞是開源醫療影像軟體 MONAI Label 的路徑穿越問題，亞馬遜高度確信是零時差（Ars、雲端安全聯盟 CSA）\n\n3️⃣ 來源判斷：亞馬遜以中等信心判斷攻擊者與中國有關（CSA）\n\n4️⃣ 用的工具：開源 AI 滲透測試框架 Cairn，本來是給防守方用；Palo Alto Networks 稱 11 月有駭客用它打了至少 19 個組織、至少 10 個被入侵（單一來源，經 Ars 轉述）\n\n5️⃣ 沒那麼萬能：代理人對一台伺服器試了 16 小時以上全失敗，對大學 GPU 伺服器試了 3 萬組帳密也失敗；亞馬遜警告，這種速度可能比許多資安團隊手動分析警報還快（Ars）\n\nAI 攻擊越來越快，防守方跟得上嗎？？你選 A 跟得上，還是 B 跟不上？？👇\n\n資料來源：Ars Technica、雲端安全聯盟 CSA（皆轉述亞馬遜威脅情報報告）、Palo Alto Networks（經 Ars 轉述）。\n照片：Carl Lender from Sunrise, USA、Buiobuione、PiDatacenters、Fukumoto、Victorgrigas / Wikimedia Commons（CC BY 2.0 / CC BY-SA 4.0 / CC BY-SA 3.0）。照片皆為資料照，非事件現場。\n\n世界越來越吵，@stay_focus_ing 陪你 Stay Focused。\n\nkeywords: AI駭客, AI代理人, 零時差漏洞, 亞馬遜, Amazon, Cairn, 資安, 網路安全, 滲透測試, MONAI Label, 開源, 醫療影像, 大學伺服器, Palo Alto, AI安全, AI新聞, 科技新聞, 網路攻擊, 自動化攻擊, 資安新聞\n\n#3tayFocu3 #AI資安 #零時差漏洞 #AI新聞 #亞馬遜",
+ "urls": [
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261129-amazon-cairn/zh-dark/slide1.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261129-amazon-cairn/zh-dark/slide2.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261129-amazon-cairn/zh-dark/slide3.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261129-amazon-cairn/zh-dark/slide4.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261129-amazon-cairn/zh-dark/slide5.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261129-amazon-cairn/zh-dark/slide6.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261129-amazon-cairn/zh-dark/slide7.jpg",
+   "type": "IMAGE"
+  }
+ ],
+ "status": "pending",
+ "created": "2026-11-29T10:40:58.611218+00:00",
+ "by": "cloud"
+}
