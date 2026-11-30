@@ -47,7 +47,7 @@
    "type": "IMAGE"
   }
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-11-30T01:14:59.252101+00:00",
  "by": "cloud",
  "cta": {
@@ -57,5 +57,7 @@
   "aliases": [
    "笔记包"
   ]
- }
+ },
+ "link": "https://www.instagram.com/p/DgWOVv0CbW6/",
+ "finished": "2026-11-30T01:25:19.187635+00:00"
 }
