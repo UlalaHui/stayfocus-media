@@ -47,7 +47,7 @@
    "type": "IMAGE"
   }
  ],
- "status": "publishing",
+ "status": "failed",
  "created": "2026-11-30T01:14:59.252101+00:00",
  "by": "cloud",
  "cta": {
@@ -57,5 +57,7 @@
   "aliases": [
    "笔记包"
   ]
- }
+ },
+ "error": "Instagram 17841421564803499/media: {\"error\":{\"message\":\"Only photo or video can be accepted as media type.\",\"type\":\"OAuthException\",\"code\":9004,\"error_subcode\":2207052,\"is_transient\":false,\"error_user_title\":\"Media download has failed. The media URI doesn't meet our requirements.\",\"error_user_msg\":\"The media could not be fetched from",
+ "finished": "2026-11-30T01:15:15.813973+00:00"
 }
