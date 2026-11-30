@@ -47,7 +47,7 @@
    "type": "IMAGE"
   }
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-11-30T13:24:45.570788+00:00",
  "by": "cloud",
  "cta": {
@@ -62,5 +62,7 @@
    "射定包",
    "shedingbao"
   ]
- }
+ },
+ "link": "https://www.instagram.com/p/DgXguJxjO2q/",
+ "finished": "2026-11-30T13:25:17.102708+00:00"
 }
