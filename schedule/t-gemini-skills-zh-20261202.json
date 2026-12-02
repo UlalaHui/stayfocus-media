@@ -47,7 +47,7 @@
    "type": "IMAGE"
   }
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-02T08:19:33.930066+00:00",
  "by": "cloud",
  "cta": {
@@ -99,5 +99,7 @@
    "寶石bao",
    "宝石bao"
   ]
- }
+ },
+ "link": "https://www.instagram.com/p/DgcHtu4l8tb/",
+ "finished": "2026-12-02T08:22:42.061166+00:00"
 }
