@@ -45,7 +45,9 @@
    "fallback": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261202-buffett-dies/zh-dark/slide8.jpg"
   }
  ],
- "status": "publishing",
+ "status": "failed",
  "created": "2026-12-02T01:10:05.592305+00:00",
- "by": "cloud"
+ "by": "cloud",
+ "error": "Instagram 18148889401718827: {\"error\":{\"message\":\"Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"error_subcode\":1349210,\"error_user_title\":\"Rate Limit Exceeded\",\"error_user_msg\":\"You are hitting rate-limits on the node that you are attempting to fetch. Please wait and try again later.\",",
+ "finished": "2026-12-02T01:16:58.339570+00:00"
 }
