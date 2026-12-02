@@ -40,7 +40,9 @@
    "fallback": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-test-20261203-amazon-ergo/zh-dark/slide7.jpg"
   }
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-02T10:21:02.500599+00:00",
- "by": "cloud"
+ "by": "cloud",
+ "link": "https://www.instagram.com/p/DgcV55ACL4q/",
+ "finished": "2026-12-02T10:23:27.188584+00:00"
 }
