@@ -1,0 +1,46 @@
+{
+ "date": "news-test-20261203-amazon-ergo",
+ "version": "zh-dark",
+ "at": "2026-12-02T18:23:02+08:00",
+ "caption": "🚨 突發｜亞馬遜首度開源！！1.1 萬億參數模型 Ergo 登場，權重直接給你下載 🤯🔥\n\n1️⃣ 發生什麼：Amazon 12/1 發布 Ergo，是它第一個自家開發的開源權重模型，主打寫程式和長時間跑的 AI 代理；權重放在 Hugging Face，授權允許商用（須遵守使用政策）（Amazon 官方、TechCrunch）\n\n2️⃣ 規格：總參數 1.1 萬億（混合專家），每個 token 啟用 550 億，上下文 100 萬 token（AWS 產品頁）\n\n3️⃣ 速度和價格：在 Amazon Bedrock 上用自家 Trainium3 晶片，每秒輸出超過 400 個 token；Turbo 模式每秒 2,200 個（有限預覽）；每百萬 token 輸入 1 美元、輸出 3 美元（AWS 產品頁、TechCrunch）\n\n4️⃣ 為什麼要開源：據 TechCrunch，Ergo 定位是「美國製」開源模型，讓企業自己部署、保護提示詞和資料；AWS 晶片副總裁 Ron Diamant 說客戶想確保提示詞是私密的\n\n5️⃣ 真的最強嗎：Amazon 稱 Ergo 在 7 項程式基準中是美國開源模型第一；但 Amazon 自己的圖表顯示，DeepSWE 上中國月之暗面的 Kimi K3.1 Pro 拿 77.9 分，高於 Ergo 的 74.2 分，另有幾項也是 Kimi 較高；閉源的 Opus 5.5 在內部測試仍領先（85.3 對 65.4）。分數皆為 Amazon 公布，未經獨立驗證\n\n你的公司會改用開源模型嗎？？A 會：資料留在自己手上最安心；B 不會：閉源模型還是比較強。你選哪一邊？？👇\n\n資料來源：Amazon 官方（12/1）、AWS 產品頁、TechCrunch（12/1）、Interesting Engineering（12/1）。\n照片：Seattle City Council from Seattle（CC BY 2.0）、Buiobuione（CC BY-SA 4.0）、Fukumoto（CC BY-SA 4.0）、Lisi Mezistrano Wolf（CC BY-SA 4.0）、Carl Lender from Sunrise, USA（CC BY 2.0）/ Wikimedia Commons。照片皆為資料照，非發布現場。\n⚠️ 僅為新聞整理，非投資建議。\n\n世界越來越吵，@stay_focus_ing 陪你 Stay Focused。\n\nkeywords: Amazon, 亞馬遜, AWS, Ergo, 開源模型, 開源權重, open-weight, Hugging Face, Amazon Bedrock, Trainium3, AI晶片, 混合專家, MoE, AI代理, AI寫程式, Kimi, 月之暗面, 企業AI, 資料隱私, 科技新聞, AI新聞, 人工智慧\n\n#3tayFocu3 #Amazon #開源模型 #AI新聞 #AWS\n",
+ "urls": [
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-test-20261203-amazon-ergo/zh-dark/slide1.mp4",
+   "type": "VIDEO",
+   "fallback": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-test-20261203-amazon-ergo/zh-dark/slide1.jpg"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-test-20261203-amazon-ergo/zh-dark/slide2.mp4",
+   "type": "VIDEO",
+   "fallback": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-test-20261203-amazon-ergo/zh-dark/slide2.jpg"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-test-20261203-amazon-ergo/zh-dark/slide3.mp4",
+   "type": "VIDEO",
+   "fallback": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-test-20261203-amazon-ergo/zh-dark/slide3.jpg"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-test-20261203-amazon-ergo/zh-dark/slide4.mp4",
+   "type": "VIDEO",
+   "fallback": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-test-20261203-amazon-ergo/zh-dark/slide4.jpg"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-test-20261203-amazon-ergo/zh-dark/slide5.mp4",
+   "type": "VIDEO",
+   "fallback": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-test-20261203-amazon-ergo/zh-dark/slide5.jpg"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-test-20261203-amazon-ergo/zh-dark/slide6.mp4",
+   "type": "VIDEO",
+   "fallback": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-test-20261203-amazon-ergo/zh-dark/slide6.jpg"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-test-20261203-amazon-ergo/zh-dark/slide7.mp4",
+   "type": "VIDEO",
+   "fallback": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-test-20261203-amazon-ergo/zh-dark/slide7.jpg"
+  }
+ ],
+ "status": "pending",
+ "created": "2026-12-02T10:21:02.500599+00:00",
+ "by": "cloud"
+}
