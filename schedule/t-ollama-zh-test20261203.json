@@ -1,0 +1,142 @@
+{
+ "date": "t-ollama-zh-test20261203",
+ "version": "zh-light",
+ "at": "2026-12-02T20:00:00+08:00",
+ "caption": "Ollama 本機跑 AI，0 元真的不用訂閱！！🦙 GitHub 近 19 萬星，在自己電腦跑模型、提示詞不外傳，官方文件 5 招一次設定好 🔥\n\n1️⃣ 一行開跑：ollama run gemma4:e2b，模型約 7.2 GB，官方建議 8 GB 顯存或 Mac 統一記憶體；聊完打 /bye 離開\n\n2️⃣ 關掉雲端功能：設 OLLAMA_NO_CLOUD=1 再重開；官方說本機跑時看不到你的提示詞和資料，代價是不能用雲端模型和網路搜尋\n\n3️⃣ 上下文預設可能只有 4k：顯存小於 24 GiB 預設 4k；代理、寫程式官方建議至少 64000，App 設定拉滑桿就能改\n\n4️⃣ Modelfile 做專屬助理：FROM＋SYSTEM 寫好，ollama create 一次，之後 ollama run 一行叫出來\n\n5️⃣ ollama ps 查效能：PROCESSOR 顯示 100% GPU 最理想；不用時 ollama stop 馬上釋放記憶體（預設閒置 5 分鐘才卸載）\n\n⚠️ 上下文越大越吃記憶體；不同模型的大小與硬體需求不同，以官方頁面為準\n\n👇 想要完整安裝＋設定步驟、Modelfile 範本？留言「羊駝包」，我私訊雲端連結給你！！\n📚 我們不只丟答案給你！！私訊的「授人以漁」指南，教你每招「為什麼有效」、怎麼自己查官方原文、怎麼用 ollama ps 驗證——學會方法，之後遇到新情況也能自己判斷 🧠\n\n來源：Ollama 官方文件、ollama.com（2026-12-02 查閱）。以上為使用技巧分享，指令、預設值與介面可能隨版本改變，以官方頁面為準。\n\n不追蹤，你可能就再也看不到我們啦！！@stay_focus_ing 幫你專注在真正重要的事。\n\nkeywords: Ollama, Ollama 教學, Ollama 怎麼用, 本機 AI, 本地模型, 本地部署 LLM, 離線 AI, 開源模型, Gemma 4, Modelfile, 上下文長度, AI 隱私, 免費 AI 工具, AI 技巧, AI 工具, 大型語言模型, 人工智慧, 科技新知, 工作效率, run llm locally, ollama tutorial, local llm\n\n#3tayFocu3 #Ollama #本地AI #AI技巧 #AI工具",
+ "urls": [
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/t-ollama-zh-test20261203/zh-light/slide1.mp4",
+   "type": "VIDEO",
+   "fallback": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/t-ollama-zh-test20261203/zh-light/slide1.jpg"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/t-ollama-zh-test20261203/zh-light/slide2.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/t-ollama-zh-test20261203/zh-light/slide3.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/t-ollama-zh-test20261203/zh-light/slide4.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/t-ollama-zh-test20261203/zh-light/slide5.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/t-ollama-zh-test20261203/zh-light/slide6.mp4",
+   "type": "VIDEO",
+   "fallback": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/t-ollama-zh-test20261203/zh-light/slide6.jpg"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/t-ollama-zh-test20261203/zh-light/slide7.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/t-ollama-zh-test20261203/zh-light/slide8.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/t-ollama-zh-test20261203/zh-light/slide9.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/t-ollama-zh-test20261203/zh-light/slide10.jpg",
+   "type": "IMAGE"
+  }
+ ],
+ "status": "pending",
+ "created": "2026-12-02T10:21:47.376046+00:00",
+ "by": "cloud",
+ "cta": {
+  "kw": "羊駝包",
+  "dm": "謝謝留言！！完整 Ollama 本機 AI 羊駝包在這裡 👇\n📄 PDF：https://drive.google.com/file/d/1hfalpqLMITKGLfGC93Gbe4wVFbAhdJBJ/view\n📝 Doc（方便複製）：https://docs.google.com/document/d/1H7B0xC60NSBh6t4spJ8FyN0n04YUDvMG45wv7WT4IpI/view\n\n9 頁：Mac / Windows / Linux 設定步驟、5 招 Ollama 官方英文原文、2 個 Modelfile 範本、API 串接、A/B 練習與來源連結。\n追蹤 @stay_focus_ing，更多 AI 技巧持續更新！！",
+  "reply": "已私訊！沒收到請查看「訊息請求」📩",
+  "aliases": [
+   "羊驼包",
+   "羊鴕包",
+   "羊鸵包",
+   "洋駝包",
+   "洋驼包",
+   "羊陀包",
+   "羊坨包",
+   "羊沱包",
+   "陽駝包",
+   "阳驼包",
+   "楊駝包",
+   "杨驼包",
+   "羊駝寶",
+   "羊驼宝",
+   "羊駝保",
+   "羊驼保",
+   "羊駝胞",
+   "羊驼胞",
+   "羊駝",
+   "羊驼",
+   "羊鴕",
+   "羊鸵",
+   "羊托包",
+   "羊拖包",
+   "羊駞包",
+   "羊馱包",
+   "羊驮包",
+   "yangtuobao",
+   "yangtuo",
+   "yang tuo bao",
+   "yangtuo bao",
+   "yangtuobo",
+   "yantuobao",
+   "yangtobao",
+   "yangtuobau",
+   "羊駝bao",
+   "羊驼bao",
+   "羊駝苞",
+   "羊驼苞",
+   "羊陀寶",
+   "洋陀包",
+   "養駝包",
+   "养驼包",
+   "羊佗包",
+   "羊駝包包",
+   "羊驼包包",
+   "揚駝包",
+   "扬驼包",
+   "Ollama包",
+   "ollama包"
+  ],
+  "replyrush_keywords": [
+   "羊駝包",
+   "羊驼包",
+   "羊鴕包",
+   "羊鸵包",
+   "洋駝包",
+   "洋驼包",
+   "羊陀包",
+   "羊坨包",
+   "羊沱包",
+   "陽駝包",
+   "阳驼包",
+   "楊駝包",
+   "杨驼包",
+   "羊駝寶",
+   "羊驼宝",
+   "羊駝保",
+   "羊驼保",
+   "羊駝胞",
+   "羊驼胞",
+   "羊駝",
+   "羊驼",
+   "羊鴕",
+   "羊鸵",
+   "羊托包",
+   "羊拖包",
+   "羊駞包",
+   "羊馱包",
+   "羊驮包",
+   "yangtuobao",
+   "yangtuo"
+  ]
+ }
+}
