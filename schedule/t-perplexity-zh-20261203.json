@@ -1,0 +1,144 @@
+{
+ "date": "t-perplexity-zh-20261203",
+ "version": "zh-light",
+ "at": "2026-12-03T09:50:00+08:00",
+ "caption": "Perplexity 搜尋框的 Focus 模式不見了？？😱 官方說明中心：Focus 模式和來源選單已移除，學術來源現在改這樣找！！順便把官方教的問法 5 招一次學會 🔥\n\n1️⃣ 問完整問題＋背景：別只打 inflation，改成 What is the current inflation rate in the US?；再加身份，例如首購族、在哪個國家\n\n2️⃣ 一次問一件事：官方說別把不相關的要求塞進同一句；直接指定格式，表格、條列、步驟都可以\n\n3️⃣ 學術來源一句話指定：提示詞加 use academic sources only，或開 perplexity.ai/academic，或左側 More → Academic；已連結的外掛用 + 或 @\n\n4️⃣ 點開來源查證：部分來源有盾牌標籤（Government、Academic、Trusted），但標籤評的是整個網站，不代表單篇正確，原文還是要自己看\n\n5️⃣ 大題目用 Deep Research：搜尋框 + 選單 → Deep Research；先問大方向再追問縮小。Pro、Max 才有，每月有額度，快問快答用一般搜尋就好\n\n⚠️ 免費版：一般搜尋幾乎無限，但 Pro Search 非常有限、沒有 Deep Research；功能與介面可能更新，以官方頁面為準\n\n👇 想要完整提示詞範本＋設定步驟？留言「查證包」，我私訊雲端連結給你！！\n📚 我們不只丟答案給你！！私訊的「授人以漁」指南，教你每招「為什麼有效」、怎麼自己查官方原文、怎麼點開來源驗證——學會方法，以後用任何 AI 搜尋都能自己判斷 🧠\n\n來源：Perplexity 官方說明中心（Help Center，2026-12-03 查閱）。以上為使用技巧分享，我們與 Perplexity 沒有合作關係。\n\n不追蹤，你可能就再也看不到我們啦！！@stay_focus_ing 幫你專注在真正重要的事。\n\nkeywords: Perplexity, Perplexity 教學, Perplexity 怎麼用, Perplexity 提示詞, AI 搜尋, AI 搜尋引擎, Deep Research, 深度研究, 學術搜尋, 論文搜尋, 查證, 事實查核, Focus 模式, 提示詞技巧, AI 技巧, AI 工具, 免費 AI 工具, 人工智慧, 研究方法, 工作效率, perplexity tips, ai research tool\n\n#3tayFocu3 #Perplexity #AI搜尋 #AI技巧 #AI工具",
+ "urls": [
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/t-perplexity-zh-20261203/zh-light/slide1.mp4",
+   "type": "VIDEO",
+   "fallback": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/t-perplexity-zh-20261203/zh-light/slide1.jpg"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/t-perplexity-zh-20261203/zh-light/slide2.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/t-perplexity-zh-20261203/zh-light/slide3.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/t-perplexity-zh-20261203/zh-light/slide4.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/t-perplexity-zh-20261203/zh-light/slide5.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/t-perplexity-zh-20261203/zh-light/slide6.mp4",
+   "type": "VIDEO",
+   "fallback": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/t-perplexity-zh-20261203/zh-light/slide6.jpg"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/t-perplexity-zh-20261203/zh-light/slide7.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/t-perplexity-zh-20261203/zh-light/slide8.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/t-perplexity-zh-20261203/zh-light/slide9.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/t-perplexity-zh-20261203/zh-light/slide10.jpg",
+   "type": "IMAGE"
+  }
+ ],
+ "status": "pending",
+ "created": "2026-12-03T01:42:16.498338+00:00",
+ "by": "cloud",
+ "cta": {
+  "kw": "查證包",
+  "dm": "謝謝留言！！完整 Perplexity 查證包在這裡 👇\n📄 PDF：https://drive.google.com/file/d/1HlznpOpf87EuSaYQ8l9ihwEz4MMoW8pg/view\n📝 Doc（方便複製）：https://docs.google.com/document/d/1Tch5xtDAv6oFf-KvK0looJ3tkhZ-ejE617Foe4zEh00/view\n\n9 頁：5 招官方英文原文＋中文解說、免費版 vs 付費版、12 個提示詞範本、學術來源與盾牌標籤、Deep Research、記憶與隱私設定、A/B 練習與來源連結。\n追蹤 @stay_focus_ing，更多 AI 技巧持續更新！！",
+  "reply": "已私訊！沒收到請查看「訊息請求」📩",
+  "aliases": [
+   "查证包",
+   "查証包",
+   "査證包",
+   "察證包",
+   "察证包",
+   "茶證包",
+   "茶证包",
+   "查正包",
+   "查政包",
+   "查整包",
+   "查症包",
+   "查征包",
+   "查徵包",
+   "查證寶",
+   "查证宝",
+   "查証寶",
+   "查證保",
+   "查证保",
+   "查證胞",
+   "查证胞",
+   "查證",
+   "查证",
+   "查証",
+   "查證苞",
+   "查證飽",
+   "查证饱",
+   "chazhengbao",
+   "chazheng",
+   "chazhenbao",
+   "査证包",
+   "察証包",
+   "茶証包",
+   "叉證包",
+   "差證包",
+   "插證包",
+   "查證包包",
+   "查证包包",
+   "查正寶",
+   "查正宝",
+   "查証保",
+   "查証胞",
+   "查证苞",
+   "cha zheng bao",
+   "chazheng bao",
+   "chazhengbo",
+   "chazengbao",
+   "chazhengbau",
+   "chzhengbao",
+   "查證bao",
+   "查证bao",
+   "Perplexity包",
+   "perplexity包"
+  ],
+  "replyrush_keywords": [
+   "查證包",
+   "查证包",
+   "查証包",
+   "査證包",
+   "察證包",
+   "察证包",
+   "茶證包",
+   "茶证包",
+   "查正包",
+   "查政包",
+   "查整包",
+   "查症包",
+   "查征包",
+   "查徵包",
+   "查證寶",
+   "查证宝",
+   "查証寶",
+   "查證保",
+   "查证保",
+   "查證胞",
+   "查证胞",
+   "查證",
+   "查证",
+   "查証",
+   "查證苞",
+   "查證飽",
+   "查证饱",
+   "chazhengbao",
+   "chazheng",
+   "chazhenbao"
+  ]
+ }
+}
