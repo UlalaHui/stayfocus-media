@@ -1,0 +1,46 @@
+{
+ "date": "news-20261202-anthropic-pace",
+ "version": "zh-dark",
+ "at": "2026-12-03T12:00:00+08:00",
+ "caption": "🚨 突發｜Anthropic 踩煞車！！下一代模型訓練至少延後 6 週，還向國會要立法 🛑🔥\n\n1️⃣ 發生什麼：據 Computerworld（12/1）、TechTimes（12/1）引述執行長 Amodei 11/30 的文章，Anthropic 把下一代模型的預訓練至少延後 6 週，從 11 月延到 1 月；他說這是主動決定，不是因為發生安全事件（CyberScoop 則報導為延後發布新模型，各家說法略有不同）\n\n2️⃣ 先等 14 天：Anthropic 說會自願試行，每個前沿新模型訓練完後等 14 天，才拿來研究下一代模型（CyberScoop、TechTimes）\n\n3️⃣ 第三方駐點：據 CyberScoop，METR、SecureBio 等評測員以「員工級權限」進駐檢查；Computerworld 報導另有逾 100 名技術人員轉去做安全專案\n\n4️⃣ 向國會提議：要求聯邦立法，設 60 到 90 天等待期，更強的模型才能用來打造下一代，監管機構可擋下發布與內部訓練；目前只是提案，報導中沒有出現任何法案（Computerworld、TechTimes）\n\n5️⃣ 業界反應：OpenAI 的 Sam Altman 在 X 發文稱人類必須掌控未來，並與 Greg Brockman 提出限制 AI 能力的「演進式上限」；David Sacks 批評是「監管俘獲」（WTVR，11/30；TechCrunch，11/30）\n\nAI 該不該主動踩煞車？？A 該：能力太快，安全要先跟上；B 不該：放慢只會讓別人超車。你選哪一邊？？👇\n\n資料來源：CyberScoop（11/30）、Computerworld（12/1）、TechTimes（12/1）、WTVR/CBS（11/30）、TechCrunch（11/30）。\n照片：TechCrunch（CC BY 2.0）、UK Prime Minister（CC BY 2.0）/ Wikimedia Commons。照片皆為資料照，非事件現場。\n\n世界越來越吵，@stay_focus_ing 陪你 Stay Focused。\n\nkeywords: Anthropic, Claude, Amodei, 阿莫迪, AI安全, AI監管, 下一代模型, 模型訓練, 預訓練, 延後訓練, 前沿模型, OpenAI, Sam Altman, 聯邦立法, 評測員, METR, AI遞迴自我改進, 科技新聞, AI新聞, 人工智慧\n\n#3tayFocu3 #Anthropic #AI安全 #OpenAI #AI新聞\n",
+ "urls": [
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261202-anthropic-pace/zh-dark/slide1.mp4",
+   "type": "VIDEO",
+   "fallback": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261202-anthropic-pace/zh-dark/slide1.jpg"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261202-anthropic-pace/zh-dark/slide2.mp4",
+   "type": "VIDEO",
+   "fallback": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261202-anthropic-pace/zh-dark/slide2.jpg"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261202-anthropic-pace/zh-dark/slide3.mp4",
+   "type": "VIDEO",
+   "fallback": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261202-anthropic-pace/zh-dark/slide3.jpg"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261202-anthropic-pace/zh-dark/slide4.mp4",
+   "type": "VIDEO",
+   "fallback": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261202-anthropic-pace/zh-dark/slide4.jpg"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261202-anthropic-pace/zh-dark/slide5.mp4",
+   "type": "VIDEO",
+   "fallback": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261202-anthropic-pace/zh-dark/slide5.jpg"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261202-anthropic-pace/zh-dark/slide6.mp4",
+   "type": "VIDEO",
+   "fallback": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261202-anthropic-pace/zh-dark/slide6.jpg"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261202-anthropic-pace/zh-dark/slide7.mp4",
+   "type": "VIDEO",
+   "fallback": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261202-anthropic-pace/zh-dark/slide7.jpg"
+  }
+ ],
+ "status": "pending",
+ "created": "2026-12-03T01:42:18.070007+00:00",
+ "by": "cloud"
+}
