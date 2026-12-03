@@ -47,7 +47,7 @@
    "type": "IMAGE"
   }
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-03T01:42:16.498338+00:00",
  "by": "cloud",
  "cta": {
@@ -140,5 +140,7 @@
    "chazheng",
    "chazhenbao"
   ]
- }
+ },
+ "link": "https://www.instagram.com/p/Dgd_je8DJCF/",
+ "finished": "2026-12-03T01:50:40.906655+00:00"
 }
