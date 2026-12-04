@@ -1,0 +1,46 @@
+{
+ "date": "news-20261204-pqc-encryption",
+ "version": "zh-dark",
+ "at": "2026-12-04T19:58:00+08:00",
+ "caption": "🚨 突發｜Claude 竟找到加密理論弱點！！Amazon、Apple、Google、OpenAI 等 9 大巨頭聯手喊：加密要盡快升級 🔐🔥\n\n1️⃣ 發生什麼：Anthropic 在 11/30（美國時間週一）公布研究，用未發布的 Claude 模型找到一種理論上可攻擊兩套後量子加密標準 ML-KEM、ML-DSA 的方法（Al Jazeera 12/1、9to5Mac 12/2）\n\n2️⃣ 有多危險：Anthropic 說對加密資料沒有「實際」威脅，但降低了它對這兩套標準數學基礎的長期信心\n\n3️⃣ 巨頭聯署：12/2 Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI、Oracle 發表聯合聲明，強力支持美國政府指引，呼籲改用 NIST 後量子加密標準並「盡快」遷移（名單依 Anthropic 官網；多數媒體報導為 8 家，未列 Meta）\n\n4️⃣ 政府表態：據 Al Jazeera、CNBC，美國國安局 NSA 呼籲政府網路營運者「立即」加速採用後量子加密；但 NSA、CISA 與國家網路總監辦公室另一份聲明說，目前評估不構成「立即且大範圍」的威脅\n\n5️⃣ 專家怎麼看：據 Al Jazeera 引述，密西根大學 Chris Peikert 說要用這方法破解，得有一台銀河大小、「完美高效」的電腦，但對未來演算法的不確定性「增加了」；Cloudflare 執行長 Prince 說這「不再是演習」（CNBC）\n\nAI 會先攻破，還是先守住加密？？A 會先攻破：研究跑太快；B 守得住：大家已在升級。你選哪一邊？？👇\n\n資料來源：Anthropic 官網聲明（12/2）、CNBC（12/2、12/3）、Al Jazeera（12/1、12/3）、9to5Mac（12/2）。\n照片：PiDatacenters（CC BY-SA 4.0）、Victorgrigas（CC BY-SA 3.0）、Carl Lender from Sunrise, USA（CC BY 2.0）、TechCrunch（CC BY 2.0）、Hernán Stockebrand（CC BY 4.0）/ Wikimedia Commons。照片皆為資料照，非事件現場。\n\n世界越來越吵，@stay_focus_ing 陪你 Stay Focused。\n\nkeywords: 後量子加密, 量子電腦, 加密, 資安, 網路安全, Anthropic, Claude, NSA, 美國國安局, NIST, ML-KEM, ML-DSA, 格密碼, Apple, Google, OpenAI, Microsoft, Cloudflare, AI資安, 科技新聞, AI新聞, 人工智慧\n\n#3tayFocu3 #後量子加密 #AI資安 #Anthropic #AI新聞\n",
+ "urls": [
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261204-pqc-encryption/zh-dark/slide1.mp4",
+   "type": "VIDEO",
+   "fallback": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261204-pqc-encryption/zh-dark/slide1.jpg"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261204-pqc-encryption/zh-dark/slide2.mp4",
+   "type": "VIDEO",
+   "fallback": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261204-pqc-encryption/zh-dark/slide2.jpg"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261204-pqc-encryption/zh-dark/slide3.mp4",
+   "type": "VIDEO",
+   "fallback": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261204-pqc-encryption/zh-dark/slide3.jpg"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261204-pqc-encryption/zh-dark/slide4.mp4",
+   "type": "VIDEO",
+   "fallback": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261204-pqc-encryption/zh-dark/slide4.jpg"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261204-pqc-encryption/zh-dark/slide5.mp4",
+   "type": "VIDEO",
+   "fallback": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261204-pqc-encryption/zh-dark/slide5.jpg"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261204-pqc-encryption/zh-dark/slide6.mp4",
+   "type": "VIDEO",
+   "fallback": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261204-pqc-encryption/zh-dark/slide6.jpg"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261204-pqc-encryption/zh-dark/slide7.mp4",
+   "type": "VIDEO",
+   "fallback": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261204-pqc-encryption/zh-dark/slide7.jpg"
+  }
+ ],
+ "status": "pending",
+ "created": "2026-12-04T11:56:03.147547+00:00",
+ "by": "cloud"
+}
