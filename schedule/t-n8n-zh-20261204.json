@@ -1,0 +1,143 @@
+{
+ "date": "t-n8n-zh-20261204",
+ "version": "zh-light",
+ "at": "2026-12-05T10:26:00+08:00",
+ "caption": "網上教你 npx n8n？？😱 n8n 官方文件寫明：舊的 npm install n8n／npx n8n 從 n8n 3.0 起不能用了，新版只用 Docker 安裝！！順便把官方 5 招免費自架 AI 自動化一次學會 🔥\n\n1️⃣ 一行指令安裝：先裝好 Docker，再跑 curl -fsSL https://get.n8n.io | sh，開瀏覽器到 localhost:5678 就能用；npm 上的 n8n 停在 2.x\n\n2️⃣ 免費註冊解鎖：自架社群版本身免費，Settings → Plan & usage → Unlock 留 email，再免費解鎖資料夾、Debug in editor、自訂執行資料 3 個功能\n\n3️⃣ 從範本開始：點 Templates 打開 n8n.io/workflows，挑接近的流程匯入，填自己的帳號憑證再調整；先看懂每個節點再啟用\n\n4️⃣ 測試先釘選資料：節點跑一次後在 OUTPUT 按 Pin data，之後測試都用同一份，不必重打外部 API、不燒額度；正式執行會忽略釘選資料\n\n5️⃣ AI 動作先讓人批准：AI Agent 的 Tools → Human review，AI 要發訊息、改紀錄、刪資料前先暫停，等你在 Slack、Telegram、Gmail 等按 Approve 或 Deny\n\n⚠️ 一鍵安裝附的沙盒只適合開發測試，官方提醒別直接開放到網路上；功能與介面可能更新，以官方文件為準\n\n👇 想要完整安裝步驟＋5 個流程範例？留言「流程包」，我私訊雲端連結給你！！\n📚 我們不只丟答案給你！！私訊的「授人以漁」指南，教你每招「為什麼有效」、怎麼自己查官方文件、怎麼先用測試資料驗證——學會方法，以後做任何自動化都能自己判斷 🧠\n\n來源：n8n 官方文件 docs.n8n.io（2026-12-04 查閱）、npm registry、Docker Hub。以上為使用技巧分享，我們與 n8n 沒有合作關係。\n\n不追蹤，你可能就再也看不到我們啦！！@stay_focus_ing 幫你專注在真正重要的事。\n\nkeywords: n8n, n8n 教學, n8n 安裝, n8n 怎麼用, n8n 自架, n8n Docker, AI 自動化, 自動化工具, 工作流程自動化, 流程自動化, AI Agent, AI 代理, 免費 AI 工具, Docker 教學, 開源工具, 無程式碼, 低程式碼, 工作效率, AI 工具, AI 技巧, 人工智慧, n8n tutorial, workflow automation\n\n#3tayFocu3 #n8n #AI自動化 #AI技巧 #AI工具",
+ "urls": [
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/t-n8n-zh-20261204/zh-light/slide1.mp4",
+   "type": "VIDEO",
+   "fallback": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/t-n8n-zh-20261204/zh-light/slide1.jpg"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/t-n8n-zh-20261204/zh-light/slide2.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/t-n8n-zh-20261204/zh-light/slide3.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/t-n8n-zh-20261204/zh-light/slide4.mp4",
+   "type": "VIDEO",
+   "fallback": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/t-n8n-zh-20261204/zh-light/slide4.jpg"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/t-n8n-zh-20261204/zh-light/slide5.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/t-n8n-zh-20261204/zh-light/slide6.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/t-n8n-zh-20261204/zh-light/slide7.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/t-n8n-zh-20261204/zh-light/slide8.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/t-n8n-zh-20261204/zh-light/slide9.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/t-n8n-zh-20261204/zh-light/slide10.jpg",
+   "type": "IMAGE"
+  }
+ ],
+ "status": "pending",
+ "created": "2026-12-05T02:23:27.667246+00:00",
+ "by": "cloud",
+ "cta": {
+  "kw": "流程包",
+  "dm": "謝謝留言！！完整 n8n 流程包在這裡 👇\n📄 PDF：https://drive.google.com/file/d/1c0lPzoMOaSrS3OtoFPT4DZWCrpZoRh9U/view\n📝 Doc（方便複製）：https://docs.google.com/document/d/1A0M1E_ji-KmgD8bsuvhcHoverd5TraFXQC7OvQt6CgQ/view\n\n9 頁：5 招官方英文原文＋中文解說、自架免費版 vs Cloud、一行安裝與升級指令、免費註冊解鎖、範本、釘選資料、人工批准、錯誤通知流程、5 個流程範例與上線前檢查表、全部來源連結。\n追蹤 @stay_focus_ing，更多 AI 技巧持續更新！！",
+  "reply": "已私訊！沒收到請查看「訊息請求」📩",
+  "aliases": [
+   "流程宝",
+   "流程寶",
+   "流程保",
+   "留程包",
+   "刘程包",
+   "劉程包",
+   "流成包",
+   "流城包",
+   "流呈包",
+   "流承包",
+   "硫程包",
+   "琉程包",
+   "六程包",
+   "流程胞",
+   "流程苞",
+   "流程飽",
+   "流程饱",
+   "流程報",
+   "流程报",
+   "流称包",
+   "流稱包",
+   "溜程包",
+   "流程",
+   "留程",
+   "流成",
+   "liuchengbao",
+   "liucheng",
+   "liuchenbao",
+   "n8n包",
+   "流乘包",
+   "流晨包",
+   "流陳包",
+   "流陈包",
+   "流程堡",
+   "流程包包",
+   "流稱寶",
+   "流称宝",
+   "留程宝",
+   "留程寶",
+   "流成宝",
+   "流成寶",
+   "liuchengbo",
+   "liuchangbao",
+   "liuchenbo",
+   "liuchengbau",
+   "liu cheng bao",
+   "liucheng bao",
+   "流程bao",
+   "N8N包",
+   "n8n流程包",
+   "N8n包"
+  ],
+  "replyrush_keywords": [
+   "流程包",
+   "流程宝",
+   "流程寶",
+   "流程保",
+   "留程包",
+   "刘程包",
+   "劉程包",
+   "流成包",
+   "流城包",
+   "流呈包",
+   "流承包",
+   "硫程包",
+   "琉程包",
+   "六程包",
+   "流程胞",
+   "流程苞",
+   "流程飽",
+   "流程饱",
+   "流程報",
+   "流程报",
+   "流称包",
+   "流稱包",
+   "溜程包",
+   "流程",
+   "留程",
+   "流成",
+   "liuchengbao",
+   "liucheng",
+   "liuchenbao",
+   "n8n包"
+  ]
+ }
+}
