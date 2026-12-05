@@ -47,7 +47,7 @@
    "type": "IMAGE"
   }
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-05T02:23:27.667246+00:00",
  "by": "cloud",
  "cta": {
@@ -139,5 +139,7 @@
    "liuchenbao",
    "n8n包"
   ]
- }
+ },
+ "link": "https://www.instagram.com/p/DgjNPl4jQc8/",
+ "finished": "2026-12-05T02:26:37.042669+00:00"
 }
