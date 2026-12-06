@@ -1,0 +1,47 @@
+{
+ "date": "news-20261206-qwen4-open",
+ "version": "zh-dark",
+ "at": "2026-12-06T18:00:00+08:00",
+ "caption": "🚨 開源｜阿里巴巴開源 Qwen4！！100 萬 token 上下文、圖片影片都看得懂，還能免費商用 🤯🔥\n\n1️⃣ 發生什麼：12/3 阿里 Qwen 團隊在 Hugging Face 上架 Qwen4 系列第一個開源模型 Qwen4-35B-A3B，可輸入文字、圖片和影片，原生上下文 1,048,576 token，Apache-2.0 授權（可商用、可修改），ModelScope（魔搭）同步上架\n\n2️⃣ 有多大：主模型 350 億參數、256 個專家，每個 token 只挑 8 個＋1 個共享專家，實際只動約 30–38 億參數（模型卡寫約 30 億、HF 部落格寫約 38 億）；另有約 200 億 n-gram 嵌入表＋20 億 MTP 參數，權重檔合計約 568 億\n\n3️⃣ 怎麼撐到 100 萬：40 層分成 10 組，每組前 3 層用 Gated DeltaNet（線性注意力，記憶體大小固定），第 4 層用 Qwen 稀疏注意力，每次最多挑 2,048 個 token 細看；官方說長文本推理更快、快取大幅縮小\n\n4️⃣ 能在自己電腦跑嗎：官方 4-bit 量化檔約 33GB，連 2-bit 也約 28GB，整個放不進 24GB 顯卡；HF 實測 Apple M5 跑 4-bit 版，開 MTP 推測解碼後生成速度快 22%；第一天就支援 transformers、llama.cpp、vLLM、SGLang、MLX，模型卡另列 Ollama、Unsloth 等\n\n5️⃣ 為什麼重要：HF 部落格說它表現接近更大的 Qwen 3.8 Flash Next，部分任務甚至更好；開源權重＋可商用授權，小團隊也能自己部署、微調長文本多模態模型\n\n開源越來越強，閉源 AI 還值得付費嗎？？A 值得：最強模型還是閉源的；B 不值得：開源夠用又能自己跑。你選哪一邊？？👇\n\n資料來源：Hugging Face 模型卡 Qwen/Qwen4-35B-A3B、HF 官方部落格「Welcome Qwen 4」（12/4）、ggml-org GGUF 檔案頁。\n照片：HoweyYuan（CC BY-SA 4.0）、Fukumoto（CC BY-SA 4.0）、Carl Lender from Sunrise, USA（CC BY 2.0）、Victorgrigas（CC BY-SA 3.0）/ Wikimedia Commons。照片皆為資料照，非事件現場。\n\n世界越來越吵，@stay_focus_ing 陪你 Stay Focused。\n\nkeywords: Qwen4, 通義千問, 阿里巴巴, Alibaba, 阿里開源, 開源模型, 開源AI, Hugging Face, MoE, 混合專家, 長上下文, 100萬token, 多模態, 本地部署, llama.cpp, Ollama, Apache 2.0, 中國AI, AI新聞, 科技新聞, 人工智慧, 大語言模型\n\n#3tayFocu3 #Qwen4 #阿里巴巴 #開源AI #AI新聞\n",
+ "urls": [
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261206-qwen4-open/zh-dark/slide1.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261206-qwen4-open/zh-dark/slide2.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261206-qwen4-open/zh-dark/slide3.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261206-qwen4-open/zh-dark/slide4.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261206-qwen4-open/zh-dark/slide5.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261206-qwen4-open/zh-dark/slide6.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261206-qwen4-open/zh-dark/slide7.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261206-qwen4-open/zh-dark/slide8.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261206-qwen4-open/zh-dark/slide9.jpg",
+   "type": "IMAGE"
+  }
+ ],
+ "status": "pending",
+ "created": "2026-12-06T07:36:31.097301+00:00",
+ "by": "cloud"
+}
