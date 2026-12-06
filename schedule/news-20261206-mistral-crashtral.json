@@ -1,0 +1,51 @@
+{
+ "date": "news-20261206-mistral-crashtral",
+ "version": "zh-dark",
+ "at": "2026-12-08T18:30:00+08:00",
+ "caption": "🚗💥 歐洲 AI｜原本要算幾小時，現在只花幾秒！！法國 Mistral 用 4 萬次撞車模擬練出 AI 🤯\n\n1️⃣ 發生什麼：12/3 Mistral 發布 Mistral Crash Dynamics（又名 Crashtral），號稱首個「全車正面碰撞」物理基礎模型；最大版 15 億參數，目前是早期預覽\n\n2️⃣ 快多少：傳統有限元素模擬撞一次，要數百到數千顆 CPU 跑好幾小時（最精細可達 24 小時）；Crashtral 幾秒就預測出車身變形與應力\n\n3️⃣ 怎麼學的：4 萬次完整車輛碰撞模擬、8 種車款預訓練；跟 LLM 一樣靠規模，15 億參數時 1 個通用模型打贏 8 個同算力的單車專家模型\n\n4️⃣ 換新車也行：沒看過的卡車 44 次模擬就達標（單車模型最少 108 次）；更細的網格，微調比從零訓練少用 18 倍模擬\n\n5️⃣ 誰在用：Stellantis 正用自家數據測試，TCS 探討合作，Nvidia 提供訓練 GPU；權重預計 2027 年 1 月在 Hugging Face 開源\n\n6️⃣ 限制：目前只會「全正面撞剛性牆」（時速 56 公里），側撞、後撞還沒有；論文自己說還不是量產工具\n\nAI 算出來的撞車結果，你敢信嗎？？A 敢：幾秒算完，新車開發更快；B 不敢：還是要真車撞過才安心 👇\n\n資料來源：\nMistral 官方部落格 mistral.ai/news/mistral-crash-dynamics\narXiv 論文 arxiv.org/abs/2612.04257（2026/12/2）\nUnite.AI（12/3）\n照片：Brian Snelson（CC BY 2.0）、Nathanael Burton（CC BY-SA 2.0）、Fukumoto（CC BY-SA 4.0）、Gregory Rocher／IFREMER（CC BY 4.0）、Pokiiri（CC BY-SA 4.0）、PiDatacenters（CC BY-SA 4.0）、Carl Lender from Sunrise, USA（CC BY 2.0）/ Wikimedia Commons。照片皆為資料照，非 Crashtral 實測。\n\n世界越來越吵，@stay_focus_ing 陪你 Stay Focused。\n\nkeywords: Mistral, Mistral AI, Crashtral, Mistral Crash Dynamics, 碰撞模擬, 撞車測試, 汽車安全, 物理基礎模型, 基礎模型, 有限元素, AI 模擬, 歐洲 AI, 法國 AI, Stellantis, Nvidia, 輝達, 開源模型, Hugging Face, 規模定律, AI 新聞, 科技新聞, 汽車產業\n\n#3tayFocu3 #MistralAI #AI新聞 #汽車安全 #科技新聞",
+ "urls": [
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261206-mistral-crashtral/zh-dark/slide1.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261206-mistral-crashtral/zh-dark/slide2.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261206-mistral-crashtral/zh-dark/slide3.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261206-mistral-crashtral/zh-dark/slide4.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261206-mistral-crashtral/zh-dark/slide5.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261206-mistral-crashtral/zh-dark/slide6.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261206-mistral-crashtral/zh-dark/slide7.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261206-mistral-crashtral/zh-dark/slide8.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261206-mistral-crashtral/zh-dark/slide9.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261206-mistral-crashtral/zh-dark/slide10.jpg",
+   "type": "IMAGE"
+  }
+ ],
+ "status": "pending",
+ "created": "2026-12-06T07:37:50.468044+00:00",
+ "by": "cloud"
+}
