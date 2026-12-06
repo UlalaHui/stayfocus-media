@@ -1,0 +1,47 @@
+{
+ "date": "news-20261206-flung-8b",
+ "version": "zh-dark",
+ "at": "2026-12-07T18:30:00+08:00",
+ "caption": "🚨 歐洲 AI｜AI 不再一個字一個字寫！！做 FLUX 的德國團隊推出 FLUNG 8B，一次草擬 128 個 token 🤯🇩🇪\n\n1️⃣ 發生什麼：德國 Freiburg 的 Black Forest Labs（AI 繪圖模型 FLUX 開發者）公開 80 億參數語言模型 FLUNG 8B；論文 12/3 上 arXiv，權重 12/4 上 Hugging Face，只用開源資料、約 1 兆 token 從零訓練\n\n2️⃣ 哪裡不一樣：一般聊天 AI（自回歸）一次只生成一個 token；FLUNG 先把 128 個 token 當成雜訊草稿，再整段一起反覆修正（variational flow matching），FLUX 畫圖用的就是同類方法\n\n3️⃣ 表現如何：寫程式 HumanEval 71.7 分（LLaDA 8B 40.9、Dream 7B 58.5），聽懂指令 IFEval 76.3（對手 62.2、62.5）；數學 GSM8K 88.9 和 iLLaDA 的 89.0 差不多，MATH 輸給 iLLaDA。10 億參數規模的同條件對照中，平行解碼時品質掉得比離散擴散少很多（作者自測）\n\n4️⃣ 13 倍是什麼：蒸餾後最高少 13 倍前向運算次數，比的是 FLUNG 自己的完整版，不是比 ChatGPT；每次運算平均解出 4.8 至 6.5 個 token，單張 GPU 就能跑\n\n5️⃣ 要冷靜看的地方：論文自己承認 FLUNG 8B 在多數測驗仍明顯落後自回歸模型 OLMo 3 7B；授權 CC BY-NC 4.0 只限非商用，模型卡寫明是研究成果\n\nAI 以後寫字會整段一起出嗎？？A 會：平行生成快太多；B 不會：一字一字還是最準。你選哪一邊？？👇\n\n資料來源：arXiv 2612.06003《Towards Training Your Language Flow Model from Scratch》（Black Forest Labs，12/3）、Hugging Face black-forest-labs/flung-8b 模型卡、aiweekly.co（12/5）。\n照片：Nobvonriedern（CC BY-SA 4.0）、Dietmar Rabich（CC BY-SA 4.0）、Fukumoto（CC BY-SA 4.0）、Victorgrigas（CC BY-SA 3.0）、PiDatacenters（CC BY-SA 4.0）、Carl Lender from Sunrise, USA（CC BY 2.0）/ Wikimedia Commons。照片皆為資料照，非事件現場。\n\n世界越來越吵，@stay_focus_ing 陪你 Stay Focused。\n\nkeywords: Black Forest Labs, FLUNG 8B, FLUX, 語言模型, 擴散模型, flow matching, 流匹配, 非自回歸, 平行解碼, 自回歸, 開源模型, Hugging Face, arXiv, 德國 AI, 歐洲 AI, LLaDA, Dream 7B, 模型蒸餾, AI 新模型, 大型語言模型, LLM, 科技新聞\n\n#3tayFocu3 #AI #語言模型 #歐洲AI #科技新聞",
+ "urls": [
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261206-flung-8b/zh-dark/slide1.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261206-flung-8b/zh-dark/slide2.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261206-flung-8b/zh-dark/slide3.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261206-flung-8b/zh-dark/slide4.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261206-flung-8b/zh-dark/slide5.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261206-flung-8b/zh-dark/slide6.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261206-flung-8b/zh-dark/slide7.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261206-flung-8b/zh-dark/slide8.jpg",
+   "type": "IMAGE"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261206-flung-8b/zh-dark/slide9.jpg",
+   "type": "IMAGE"
+  }
+ ],
+ "status": "pending",
+ "created": "2026-12-06T07:37:14.632247+00:00",
+ "by": "cloud"
+}
