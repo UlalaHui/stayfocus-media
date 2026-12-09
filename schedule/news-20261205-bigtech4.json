@@ -60,7 +60,9 @@
    "fallback": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261205-bigtech4/zh-dark/slide11.jpg"
   }
  ],
- "status": "publishing",
+ "status": "failed",
  "created": "2026-12-05T10:40:57.845726+00:00",
- "by": "cloud"
+ "by": "cloud",
+ "error": "Instagram 17841421564803499/media: {\"error\":{\"message\":\"The caption was too long.\",\"type\":\"OAuthException\",\"code\":36004,\"error_subcode\":2207010,\"is_transient\":false,\"error_user_title\":\"Caption Too Long\",\"error_user_msg\":\"The submitted caption was 2,538 characters long. The maximum number of characters permitted for a caption is 2,200",
+ "finished": "2026-12-09T11:02:11.207254+00:00"
 }
