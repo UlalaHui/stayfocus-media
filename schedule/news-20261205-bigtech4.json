@@ -1,7 +1,7 @@
 {
  "date": "news-20261205-bigtech4",
  "version": "zh-dark",
- "at": "2026-12-09T19:12:00+08:00",
+ "at": "2026-12-09T19:49:00+08:00",
  "caption": "🔥 AI 四巨頭大比拼｜Google vs 微軟 vs Meta vs Amazon，一年狂砸逾 7,200 億美元搶 AI 地盤！！誰會贏？？💸⚔️\n\n1️⃣ Google 全套自己做：Gemini 4 系列、Gemini App 用戶破 10 億；第 8 代 TPU 分訓練版 8t、推論版 8i；Google Cloud 第三季營收 +103% 至 307 億美元，但雲端市佔 16% 仍排第三 🧠\n\n2️⃣ 微軟主攻上班族：5 萬席以上 Copilot 大客戶一年多了 8 倍；模型走 OpenAI＋自研 MAI 雙軌；Azure 營收 +48%，雲端市佔 19% 排第二 💼\n\n3️⃣ Meta 大轉彎：Meta AI 進駐 FB、IG、WhatsApp，旗下 App 每天 36.4 億人使用；4 月推出不公開權重的 Muse Spark（舊 Llama 仍可下載）；自研 MTIA 晶片 🔄\n\n4️⃣ Amazon 開模型超市：Bedrock 上架逾百款模型（Anthropic、OpenAI、Meta、Nova）；AWS 營收 +39%，雲端市佔 26% 仍是全球第一；Rufus 已併入 Alexa for Shopping，近 12 個月逾 4 億顧客用過 🛒\n\n5️⃣ 2026 資本支出：Amazon 約 2,200 億、Google 1,950–2,050 億、微軟約 1,700 億（2026 曆年）、Meta 1,350–1,450 億美元，合計逾 7,200 億。Google、Meta 第三季自由現金流已轉負，Amazon 近 12 個月 −424 億，只有微軟仍是正數 😱\n\n我們的觀點：短期沒有單一贏家，各守一個戰場；真正的考驗是砸下的錢能不能變成利潤 ⚔️\n\n四巨頭誰最先回本？？A Google、B 微軟、C Meta、D Amazon 🤔\n\n📚 參考資料：\n① Alphabet 2026 第三季財報 https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000080/googexhibit991q32026.htm\n② 微軟 FY27 第一季法說會 https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1\n③ Meta 2026 第三季財報 https://www.sec.gov/Archives/edgar/data/0001326801/000162828026066700/meta-09302026xexhibit991.htm\n④ Amazon 2026 第三季財報 https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm\n⑤ Synergy Research 雲端市佔 https://www.srgresearch.com/articles/cloud-market-growth-rate-surges-to-well-over-50-per-year-q3-revenues-reach-168-billion\n⑥ Google 第 8 代 TPU https://www.itpro.com/infrastructure/google-cloud-eighth-generation-tpu-8t-8i-ai-inference-training\n⑦ Meta Muse Spark https://venturebeat.com/technology/goodbye-llama-meta-launches-new-proprietary-ai-model-muse-spark-first-since\n⑧ AWS Bedrock 模型清單 https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards.html\n照片：Wikimedia Commons（CC BY／CC BY-SA）：PiDatacenters、Maurizio Pesce、Coolcaesar、Anthony Quintano、Buiobuione、Victorgrigas、Joël van der Loo、Tony Webster。人物照為 2015、2018 年資料照。\n僅為新聞整理，非投資建議。\n\n世界越來越吵，@stay_focus_ing 陪你 Stay Focused。\n\nkeywords: Google, Microsoft, Meta, Amazon, 微軟, AI四巨頭, 科技巨頭, AI資本支出, 自由現金流, Gemini 4, Copilot, Muse Spark, Bedrock, AWS, Azure, Google Cloud, TPU, 雲端市佔, AI競賽, AI新聞\n\n#3tayFocu3 #AI新聞 #科技巨頭 #AI競賽 #雲端",
  "urls": [
   {
@@ -60,9 +60,7 @@
    "fallback": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261205-bigtech4/zh-dark/slide11.jpg"
   }
  ],
- "status": "failed",
- "created": "2026-12-09T11:09:59.738022+00:00",
- "by": "cloud",
- "error": "Instagram 18149888425718827: {\"error\":{\"message\":\"Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"error_subcode\":1349210,\"error_user_title\":\"Rate Limit Exceeded\",\"error_user_msg\":\"You are hitting rate-limits on the node that you are attempting to fetch. Please wait and try again later.\",",
- "finished": "2026-12-09T11:13:42.363561+00:00"
+ "status": "pending",
+ "created": "2026-12-09T11:47:45.596631+00:00",
+ "by": "cloud"
 }
