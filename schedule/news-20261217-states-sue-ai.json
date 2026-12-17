@@ -1,0 +1,51 @@
+{
+ "date": "news-20261217-states-sue-ai",
+ "version": "zh-dark",
+ "at": "2026-12-17T14:33:00+08:00",
+ "caption": "🚨 OpenAI、Anthropic 被告上法院，可能被迫停訓！！美國 4 州要 AI 巨頭先暫停訓練最強新模型 😱⚖️\n\n1️⃣ 發生什麼：12/16 羅德島、肯塔基、新墨西哥、新罕布夏 4 州總檢察長（2 位共和黨、2 位民主黨），在羅德島聯邦法院一起提告 9 家 AI 公司：OpenAI、Anthropic、Google、Meta、SpaceX，還有中國的阿里巴巴、DeepSeek、月之暗面（Moonshot AI）、智譜（Z.ai）🏛️\n\n2️⃣ 告什麼：4 州主張，開發最先進的 AI 在法律上屬於「超危險活動」。訴狀說，這些公司在拿每個州民的命「玩俄羅斯輪盤」，擔心 AI 被拿來駭客攻擊、人類失去控制，甚至可能出現大規模停電或生物武器 ☠️\n\n3️⃣ 要什麼：不求罰款！要求法官先下令，美國被告停止訓練、發布「高風險」前沿模型，直到證明「足夠安全」；由獨立監督員把關，還要保護吹哨者。大家常用的聊天機器人不在範圍內 🛑\n\n4️⃣ 有多危險：據 CBS 報導，4 州引用被告公司自己預估的大規模災難機率：10% 到 25%；Anthropic 執行長 Amodei 則說，滅絕風險「遠低於」10% 🎲\n\n5️⃣ 公司怎麼回：Anthropic 不同意訴訟的說法，但支持政府強力監管和獨立評估；OpenAI 希望國會通過前沿 AI 安全法，並提議成立聯邦 AI 監管機構。其他被告沒有立即回應，接下來由羅德島聯邦法官決定 ⏳\n\n最強 AI 該不該先停下來？？A 該停，安全第一；B 不該，會輸給中國；C 交給國會立法；D 只停最強的模型 🤔\n\n資料來源：CNBC（12/16）、CBS News（12/16）、Sinclair / CBS4（12/16）。\n照片：General Services Administration（公有領域）、Tony Webster from Minneapolis, Minnesota, United States、TechCrunch、UK Prime Minister（CC BY 2.0）/ Wikimedia Commons；devdsp（CC BY 2.0）/ Flickr。照片皆為資料照，非事件現場。\n\n世界越來越吵，@stay_focus_ing 陪你 Stay Focused。\n\nkeywords: AI 訴訟, AI 安全, 前沿模型, 超危險活動, OpenAI, Anthropic, Google, Meta, SpaceX, DeepSeek, 阿里巴巴, 月之暗面, 智譜, 州總檢察長, 聯邦法院, 暫停訓練, AI 監管, Dario Amodei, 科技新聞, 人工智慧\n\n#3tayFocu3 #AI安全 #OpenAI #AI新聞 #人工智慧",
+ "urls": [
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261217-states-sue-ai/zh-dark/slide1.mp4",
+   "type": "VIDEO",
+   "fallback": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261217-states-sue-ai/zh-dark/slide1.jpg"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261217-states-sue-ai/zh-dark/slide2.mp4",
+   "type": "VIDEO",
+   "fallback": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261217-states-sue-ai/zh-dark/slide2.jpg"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261217-states-sue-ai/zh-dark/slide3.mp4",
+   "type": "VIDEO",
+   "fallback": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261217-states-sue-ai/zh-dark/slide3.jpg"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261217-states-sue-ai/zh-dark/slide4.mp4",
+   "type": "VIDEO",
+   "fallback": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261217-states-sue-ai/zh-dark/slide4.jpg"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261217-states-sue-ai/zh-dark/slide5.mp4",
+   "type": "VIDEO",
+   "fallback": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261217-states-sue-ai/zh-dark/slide5.jpg"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261217-states-sue-ai/zh-dark/slide6.mp4",
+   "type": "VIDEO",
+   "fallback": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261217-states-sue-ai/zh-dark/slide6.jpg"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261217-states-sue-ai/zh-dark/slide7.mp4",
+   "type": "VIDEO",
+   "fallback": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261217-states-sue-ai/zh-dark/slide7.jpg"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261217-states-sue-ai/zh-dark/slide8.mp4",
+   "type": "VIDEO",
+   "fallback": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261217-states-sue-ai/zh-dark/slide8.jpg"
+  }
+ ],
+ "status": "pending",
+ "created": "2026-12-17T06:30:26.578815+00:00",
+ "by": "cloud"
+}
