@@ -1,0 +1,51 @@
+{
+ "date": "news-20261218-claude-conjectures",
+ "version": "zh-dark",
+ "at": "2026-12-18T10:47:00+08:00",
+ "caption": "🧬 Anthropic 砸 1 億美元請科學家驗證 Claude 的 270 個猜想！！AI 兩個月挖出數萬個生物學新線索 🔬🤯\n\n1️⃣ 發生什麼：12/17 Anthropic 推出「Claude 猜想」（Claude Conjectures）公開目錄。過去 2 個月，分子生物團隊帶著上千個 Claude AI 代理，掃描公開的基因體、蛋白質資料，找出數萬個候選發現，精選 270 個公開 🧪\n\n2️⃣ 怎麼找到的：「基因凝視」：一次給 Claude 最多 64,000 個 DNA 字母，不用專門軟體，讓它自己找出不尋常的規律。AI 代理互相挑錯、查文獻、重做分析、打分，至少 1 位人類科學家認為值得測試才收進目錄 👀\n\n3️⃣ 找到什麼：遺傳密碼一般 3 個字母一組，有些生物可能 8 個、甚至 16 個一組；人腦裡一個被忽略的活躍基因；鯊魚鼻子可能有一整群新的嗅覺受體；蜂鳥可能沒有殺手 T 細胞；另有約 60 個「大自然的基因編輯器」候選 🦈\n\n4️⃣ 錢怎麼給：最多 1 億美元！每個計畫拿現金 12 萬美元 + 10 萬美元 Claude 額度，學術或非營利機構才能申請，一個猜想只給一份。結果歸實驗室，但 6 個月內要公開，失敗也要公開；現在開放申請，1 月第一週開始審 💰\n\n5️⃣ 可信嗎：Anthropic 自家實驗室只有 4 個有初步證據（例如新一類會切 DNA 的酵素 FRIDGE），全部都還沒經過同儕審查。官方自己承認有些會是錯的、有些可能早就有人知道；據 WIRED 報導，也有學者寧願科學家自己用 Claude 想點子 ⚠️\n\nAI 想出的科學點子，你信嗎？？A 信，科學要加速了；B 等實驗結果再說；C 只是資料探勘；D 科學家該自己想 🤔\n\n資料來源：Anthropic 官方公告（12/17）、SiliconANGLE（12/17）、Axios（12/17）、WIRED（12/17）。\n照片：U.S. Department of Energy（公有領域）/ Wikimedia Commons；Stephane Lesbats (IFREMER)、Flocci Nivis（CC BY 4.0）/ Wikimedia Commons；TechCrunch（CC BY 2.0）/ Wikimedia Commons。照片皆為資料照，非事件現場。\n\n世界越來越吵，@stay_focus_ing 陪你 Stay Focused。\n\nkeywords: Claude 猜想, Claude Conjectures, Anthropic, Claude, AI 科學, AI 生物學, 基因體, DNA, 基因編輯, 遺傳密碼, AI 代理, 科學發現, 研究經費, 1 億美元, 鯊魚嗅覺, 蜂鳥, 同儕審查, 科技新聞, 人工智慧, AI 新聞\n\n#3tayFocu3 #Claude #Anthropic #AI新聞 #人工智慧",
+ "urls": [
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261218-claude-conjectures/zh-dark/slide1.mp4",
+   "type": "VIDEO",
+   "fallback": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261218-claude-conjectures/zh-dark/slide1.jpg"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261218-claude-conjectures/zh-dark/slide2.mp4",
+   "type": "VIDEO",
+   "fallback": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261218-claude-conjectures/zh-dark/slide2.jpg"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261218-claude-conjectures/zh-dark/slide3.mp4",
+   "type": "VIDEO",
+   "fallback": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261218-claude-conjectures/zh-dark/slide3.jpg"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261218-claude-conjectures/zh-dark/slide4.mp4",
+   "type": "VIDEO",
+   "fallback": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261218-claude-conjectures/zh-dark/slide4.jpg"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261218-claude-conjectures/zh-dark/slide5.mp4",
+   "type": "VIDEO",
+   "fallback": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261218-claude-conjectures/zh-dark/slide5.jpg"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261218-claude-conjectures/zh-dark/slide6.mp4",
+   "type": "VIDEO",
+   "fallback": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261218-claude-conjectures/zh-dark/slide6.jpg"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261218-claude-conjectures/zh-dark/slide7.mp4",
+   "type": "VIDEO",
+   "fallback": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261218-claude-conjectures/zh-dark/slide7.jpg"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261218-claude-conjectures/zh-dark/slide8.mp4",
+   "type": "VIDEO",
+   "fallback": "https://raw.githubusercontent.com/UlalaHui/stayfocus-media/main/media/news-20261218-claude-conjectures/zh-dark/slide8.jpg"
+  }
+ ],
+ "status": "pending",
+ "created": "2026-12-18T02:44:40.486728+00:00",
+ "by": "cloud"
+}
