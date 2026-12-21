@@ -47,7 +47,7 @@
    "type": "IMAGE"
   }
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-21T15:08:27.345091+00:00",
  "by": "cloud",
  "cta": {
@@ -149,5 +149,7 @@
    "yinsiba",
    "yinsbao"
   ]
- }
+ },
+ "link": "https://www.instagram.com/p/DhNxb7plbR7/",
+ "finished": "2026-12-21T15:10:06.590385+00:00"
 }
